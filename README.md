@@ -1,19 +1,29 @@
 # Emberwild — a survival game
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/0xDimzy/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/0xDimzy/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 A top-down 2D survival game that runs from plain static files in a desktop browser,
 no network, no build step. You wake in a clearing with one pair of hands. Gather
 wood, stone, berries and mushrooms, build a campfire before dark, and hold the
 firelight when the wolves come out at night.
 
-Made for the make.fun bounty **"Make the best survival game you can"**
+Entry for the make.fun bounty **"Make the best survival game you can"**
 (`best-survival-game-20261130-2200`).
 
-## Play
+## Run it
 
 ```sh
 node serve.ts
 # open http://localhost:8080
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8jrtwwp0&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
+
+## Play
 
 Move with **WASD / arrow keys** (hold **Shift** to sprint). Aim with the mouse.
 **Click** or press **E** to chop trees, mine rocks, pick berries — and to fight.
